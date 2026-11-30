@@ -1,0 +1,627 @@
+.part1-home{
+    text-align: center;
+    padding: 50px;
+     background-color: #0a0a0a;
+}
+.hallo{
+    border: 1px solid #ff6900;
+    width: 200px;
+    height: 40px;
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   gap: 4px;
+   background-color: #25160b;
+}
+.hallo i{
+    color: #ff6900;
+    font-size: 10px;
+}
+.hallo p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 500;
+line-height: 20px;
+color: oklch(0.87 0 0);
+margin-top: 10px;
+}
+.part1-home h1,
+.part1-home > span{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 72px;
+font-weight: 700;
+line-height: 90px;
+color: rgb(255, 255, 255);
+}
+.part1-home > span{
+    color: #faa41f;
+}
+.part1-home > p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 24px;
+font-weight: 400;
+line-height: 39px;
+color: oklch(0.708 0 0);
+}
+.btn1-part1{
+    width: 200px;
+    height: 45px;
+    background-color: #ec5c0d;
+    border: none;
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: rgb(255, 255, 255);
+margin-left: 10px;
+}
+.btn2-part1{
+    width: 150px;
+    height: 45px;
+    background-color: #160e09;
+    border: 1px solid #323131;
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: white;
+}
+.buttons-part1-home{
+    margin-bottom: 70px;
+}
+.card-part1 i{
+    color: #ff6900;
+    font-size: 24px;
+    margin-bottom: 4px;
+}
+.card-part1 p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 30px;
+font-weight: 700;
+line-height: 36px;
+color: #f69c1e;
+}
+.card-part1 span{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.556 0 0);
+}
+.card-part1{
+    border: 1ps solid #323131;
+    background-color: #141414;
+    padding: 12px 30px;
+    width: 160px;
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+}
+.card-part1:hover{
+    transform: scale(1.1);
+}
+.cards-part1 {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+.hallo {
+    margin: 0 auto 20px;
+}
+/* part 3 */
+.part3-home{
+padding: 50px 40px;
+text-align: center;
+background-color: #111111;
+}
+.part3-home h2{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 60px;
+font-weight: 700;
+line-height: 75px;
+color: rgb(255, 255, 255);
+}
+.part3-home > p{
+font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 29.25px;
+color: oklch(0.708 0 0);
+}
+.cards-part3 {
+    display: flex;
+   gap: 20px;
+   justify-content: center;
+}
+.card-part3{
+    width: 260px;
+    padding: 20px 20px;
+    border-radius: 15px;
+   background-color: #161616;
+   margin-top: 20px;
+   margin-bottom: 20px;
+   display: flex;
+   justify-content: space-between;
+   transition: background 0.3s ease;
+   transition: transform 0.3s ease;
+   border: 1px solid #262626;
+}
+.icon-card-part3{
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #2e1e14;
+    margin-bottom: 15px;
+}
+.icon-card-part3 i{
+    color: #ff6900;
+    font-size: 20px;
+}
+.card-part3 p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 18px;
+font-weight: 700;
+line-height: 28px;
+color: rgb(255, 255, 255);
+}
+.card-part3 span{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklab(0.980302 0.0000435467 0.0000191959 / 0.80716);
+}
+.non-display{
+    width: 25px;
+    height: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#262626;
+    margin-top: 30px;
+    margin-left: 20px;
+    display: none;
+}
+.non-display i{
+    color: white;
+}
+.card-part3:hover{
+    background-color: #ff6900 ;
+    transform: translateY(-4px);
+}
+.card-part3:hover i{
+    color: white;
+}
+.card-part3:hover .non-display{
+   display: inline;
+}
+.uni-card-part3{
+   margin-right: 168px;
+}
+/* part 4 */
+.part4{
+    padding: 50px 100px;
+    background-color: #0a0a0a;
+}
+.events{
+    display: flex;
+    gap: 10px;
+    width: 100px;
+    height: 30px;
+    border: 1px solid #62310e;
+    background-color: #22150b;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 10px;
+    margin-bottom: 20px;
+   
+}
+.events i{
+    color: #ff6900;
+    font-size: 8px;
+}
+.events p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(249, 115, 22);
+margin-top: 10px;
+}
+.part4 h2{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 60px;
+font-weight: 700;
+line-height: 75px;
+color: rgb(255, 255, 255);
+}
+
+.paragragh p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 29.25px;
+color: oklch(0.708 0 0);
+}
+.button button{
+    border: none;
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: oklab(0.741411 0.110353 0.152685);
+background-color: #0a0a0a;
+}
+.cards-part4{
+    display: flex;
+    gap: 30px;
+}
+
+.image-card{
+    position: relative;
+}
+.card-part4-home{
+    border-radius: 20px;
+    background-color: #161616;
+    padding-bottom: 20px;
+}
+.image-card img{
+    width: 100%;
+     border-radius: 20px;
+    
+}
+.content-image{
+    width: 70px;
+    height: 25px;
+    background-color: #100f0f;
+    text-align: center;
+    padding: 5px 5px;
+    position: absolute;
+    top: 12px;
+    right: 13px;
+}
+.content-image p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 12px;
+font-weight: 600;
+line-height: 16px;
+color: rgb(255, 255, 255);
+}
+.clock{
+    display: flex;
+    gap: 13px;
+    margin-top: 10px;
+    align-items: center;
+}
+.clock p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.556 0 0);
+margin-top: 10px;
+}
+.card-part4-home h3{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 20px;
+font-weight: 700;
+line-height: 25px;
+color: white;
+}
+.clock i{
+    color: #737373;
+}
+.card-part4-home > p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 22.75px;
+color: oklch(0.708 0 0);
+}
+.card-part4-home h3,
+.clock,
+.card-part4-home p,
+.userName{
+    margin-right: 20px;
+}
+.card-part4-home hr{
+    color: #262626;
+}
+.userName img{
+    width: 40px;
+    height: 40px;
+    border: 1px solid #262626;
+}
+.userName{
+    display: flex;
+    gap: 7px;
+}
+.con-userName h4{
+font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(255, 255, 255);
+}
+.con-userName p{
+font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 12px;
+font-weight: 400;
+line-height: 16px;
+color: oklch(0.556 0 0);
+margin: 0;
+}
+.user{
+    display: flex;
+    justify-content: space-between;
+}
+.arrow{
+     width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#2e1e14;
+    margin-left: 20px;
+    border-radius: 2px solid #592d10;
+}
+.arrow i{
+    color: #ff6900;
+
+}
+/* part 5 */
+.part5{
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    background-color: #0a0a0a;
+    padding: 70px 100px;
+}
+.content-part5-home{
+    padding: 40px 50px;
+     border-radius: 15px;
+    justify-content: center;
+    border: 1px solid #262626;
+    width: 60%;
+     flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.icon-part5-home{
+       display: flex;
+    justify-content:center ;
+    align-items: center;
+    background: linear-gradient(to left,#fc5800,#ff6300);
+    width: 55px;
+    height: 55px;
+    border-radius: 15px;
+    margin: 0 auto 20px;
+}
+.icon-part5-home i{
+    color: #fff;
+    font-size: 24px;
+}
+.part5 h4{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 36px;
+font-weight: 700;
+line-height: 40px;
+color: rgb(255, 255, 255);
+}
+.content-part5-home{
+    background-color: #161616;
+}
+.content-part5-home   span{
+    background: linear-gradient(to left,#fab822,#f97d18);
+    background-clip: text;
+      color: transparent;
+}
+.content-part5-home > p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 28px;
+color: oklch(0.708 0 0);
+}
+.input-button-part5-home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+.input-button-part5-home input{
+    background-color: #0a0a0a;
+    padding: 12px 12px;
+    border-radius: 10px;
+    border: 1px solid #242424;
+    width: 50%;
+}
+.input-button-part5-home input:focus{
+    border-color: #f74f00;
+}
+.input-button-part5-home button{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: rgb(255, 255, 255);
+background: linear-gradient(to left,#f64c00,#ff6700);
+border: none;
+border-radius: 10px;
+padding: 10px 15px;
+width: 20%;
+}
+.images{
+    display: flex;
+    justify-content: space-between;
+}
+.images p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.556 0 0);
+}
+.images span{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(255, 255, 255);
+}
+/* part2 */
+.card-part2-home{
+      text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+    
+}
+.read-article {
+    border: none;
+    font-family: Tajawal, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #f97316;
+}
+.image-part2-home img{
+    width: 600px;
+    border-radius: 12px;
+    height: 400px;
+}
+.conent-part2-home-card{
+    padding: 20px 24px;
+    background-color: #161616;
+    border-radius: 15px;
+   
+}
+.time-part2-home p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.556 0 0);
+}
+.icon-time-part2-home i{
+    color: oklch(0.556 0 0);
+}
+.conent-part2-home-card >p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 30px;
+font-weight: 700;
+line-height: 37.5px;
+color: white;
+}
+.conent-part2-home-card >span{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 400;
+line-height: 26px;
+color: oklch(0.708 0 0);
+
+}
+.simage-part2-home img{
+    width: 60px;
+    height: 60px;
+}
+.name-part2-home p{
+font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 600;
+line-height: 20px;
+color: rgb(255, 255, 255);
+margin-bottom: 0;
+}
+.name-part2-home span{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 12px;
+font-weight: 400;
+line-height: 16px;
+color: oklch(0.556 0 0);
+}
+.image-user-button button{
+    border: none;
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 600;
+line-height: 20px;
+color: oklch(0.705 0.213 47.604);
+background-color: transparent;
+}
+.cat-part2-home{
+    background-color: #2e1e14;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     width: 70px;
+     height: 30px;
+}
+.cat-part2-home p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 12px;
+font-weight: 600;
+line-height: 16px;
+color: oklch(0.705 0.213 47.604);
+margin-top: 8px;
+}
+.image-user-button{
+    margin-top: 100px;
+}
+.pill-part2-home{
+    background-color: #28170b;
+    width: 100px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+}
+.pill-part2-home p {
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 500;
+line-height: 20px;
+color: rgb(249, 115, 22);
+margin-top: 8px;
+}
+.pill-part2-home i{
+    font-size: 6px;
+    color: rgb(249, 115, 22);
+}
+.part2-home{
+    padding: 15px 50px;
+    background-color: #0a0a0a;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.part2-home h2{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 60px;
+font-weight: 700;
+line-height: 75px;
+color: rgb(255, 255, 255);
+}
+.content-part2-home p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 29.25px;
+color: oklch(0.708 0 0);
+}
+.button-part2-home button{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 500;
+line-height: 24px;
+color: rgb(255, 255, 255);
+border: none;
+border-radius: 12px;
+background: linear-gradient(to left,#f64b00,#ff6800);
+padding: 10px 10px;
+}

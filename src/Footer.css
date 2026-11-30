@@ -1,0 +1,162 @@
+.char3{
+    width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ff6300;
+}
+.char3 p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 20px;
+font-weight: 700;
+line-height: 28px;
+color: rgb(255, 255, 255);
+margin-top: 9px;
+}
+.content-p4-up-footer p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 22.75px;
+color: oklch(0.556 0 0);
+margin-top: 10px;
+}
+.link-p4-up-footer {
+     width: 43px;
+    height: 43px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #161616;
+    border: 1px solid #737373;
+    transition: background 0.5ms ease;
+    transition: transform 0.5ms ease;
+}
+.link-p4-up-footer:hover{
+    background-color:#ff6300 ;
+    transform: scale(1.1);
+}
+.link-p4-up-footer:hover i {
+    color: white;
+}
+.link-p4-up-footer i{
+    color: #737373;
+}
+.line{
+    width: 30px;
+    height: 2px;
+   background: linear-gradient(to right,#ff6e00,#f3a900);
+   margin-top: 11px;
+   border-radius: 30px;
+}
+.title-p3-up-footer h5{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: rgb(255, 255, 255);
+margin-bottom: 12px;
+}
+.list-p3-up-footer i{
+    display: none;
+    transition: display 0.3s ease;
+}
+.list-p3-up-footer ul{
+    list-style-type: none;
+}
+.list-p3-up-footer li{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.556 0 0);
+ transition: transform 0.3s ease;
+ margin-bottom:12px ;
+}
+li:hover i {
+    display: inline;
+    color:#ff6300 ;
+}
+li:hover {
+    transform: translateX(-5px);
+}
+.content-p1-up-footer p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.556 0 0);
+}
+.Footer{
+    background-color: #0a0a0a;
+    padding: 30px 30px;
+}
+.title-p4-up-footer h5{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 20px;
+font-weight: 700;
+line-height: 28px;
+color: rgb(255, 255, 255);
+}
+.p1-up-footer button{
+    width: 100%;
+    height: 40px;
+    margin-top: 10px;
+   background: linear-gradient(to right,#f87015,#ec5c0e);
+   font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 600;
+line-height: 20px;
+color: rgb(255, 255, 255);
+}
+.p1-up-footer input{
+    background-color: #161616;
+    border-radius: 10px;
+    border: 1px solid #262626 ;
+    padding: 10px ;
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: rgb(255, 255, 255);
+width: 100%;
+
+}
+.title-p4-up-footer{
+    margin-left: 100px;
+}
+.Footer hr{
+    color: #737373;
+    margin-top: 65px;
+}
+.p2-down-footer{
+    margin-right: 70px;
+}
+.p2-down-footer p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.439 0 0);
+}
+.p2-down-footer i{
+    color: #ff6900;
+}
+.p1-down-footer{
+    margin-left: 70px;
+}
+.p1-down-footer a{
+    text-decoration: none;
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.439 0 0);
+transition: color 0.5ms ease;
+}
+.p1-down-footer a:hover{
+   color: oklab(0.690355 0.135708 0.14864);
+}

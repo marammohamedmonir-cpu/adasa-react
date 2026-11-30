@@ -1,0 +1,80 @@
+.NotFound h1{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 180px;
+font-weight: 900;
+line-height: 180px;
+color: transparent;
+background: linear-gradient(to left,#ff8800,#fe8700);
+background-clip: text;
+}
+.icon-notFound {
+    width: 90px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #3f2d08;
+    border: 1px solid #462d08;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.icon-notFound i{
+    color: #ff6900;
+    stroke-width: 1.5;
+    font-size: 25px;
+}
+.NotFound h2{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 30px;
+font-weight: 700;
+line-height: 36px;
+color: rgb(255, 255, 255);
+}
+.NotFound p{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 18px;
+font-weight: 400;
+line-height: 28px;
+color: oklch(0.708 0 0);
+}
+.NotFound span{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 14px;
+font-weight: 400;
+line-height: 20px;
+color: oklch(0.556 0 0);
+}
+.NotFound{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 30px;
+    background-color: #0d0c0a;
+    text-align: center;
+}
+.btn1-NotFound,
+.btn2-NotFound{
+    padding: 12px 12px;
+    margin-left: 10px;
+      text-decoration: none;
+}
+.btn1-NotFound{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: rgb(255, 255, 255);
+background-color: #ee600f;
+}
+.btn2-NotFound{
+    font-family: Tajawal, system-ui, -apple-system, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: white;
+background-color: #100d0a;
+border: 2px solid #1c1916;
+}
+.NotFound hr{
+    border: 2px solid #262626;
+}
